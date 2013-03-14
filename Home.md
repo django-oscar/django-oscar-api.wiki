@@ -21,3 +21,9 @@ Recommended to be excluded from API version 1.0:
 Questions:
 
 * Which REST framework to use: TastyPie or django REST framework.  I have a mild preference for Tastypie as I know it better and it is easily extensible.
+
+Resources:
+
+    /api/v1/products/
+    /api/v1/categories/
+    /api/v1/basket/
