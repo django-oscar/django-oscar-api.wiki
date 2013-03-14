@@ -4,14 +4,19 @@ Requirements:
 * The APIs should pick up any customised models within that project and expose their fields in the API
 * The APIs should be extensible so that projects can customise the output, authentication and authorization.
 * The APIs should expose the models from django-oscar-stores if this extension is installed (as this will be a common requirement).
+* The APIs should be versioned.
 
 APIs:
 
-* User
-* Readonly product data, possibly including a search filter that uses the appropriate backend (eg Solr)
+* User registration and authentication
+* User profile details (picking up on customised models)
+* User order history
+* Readonly product data, possibly including a search filter that uses the appropriate backend (eg Solr).  This would enable both search and category browsing as well as display of product details.
 * Offers
 * Basket (including write operations to modify the basket)
-* Checkout (could be tricky to do in a flexible/extensible way)
+
+Recommended to be excluded from API version 1.0:
+* Checkout (could be tricky to do in a flexible/extensible way).  Initially this requirement would be best met by a mobile HTML view served from the server.  This is more immediately maintainable, secure and flexible. 
 
 Questions:
 
