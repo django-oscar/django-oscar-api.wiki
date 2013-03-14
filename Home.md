@@ -7,6 +7,7 @@ Requirements:
 
 APIs:
 
+* User
 * Readonly product data, possibly including a search filter that uses the appropriate backend (eg Solr)
 * Offers
 * Basket (including write operations to modify the basket)
